@@ -24,7 +24,7 @@ export const PrivacyPolicyPage: React.FC = () => {
             Privacy Policy
           </h1>
           <p className="text-text-secondary text-lg">
-            Last Updated: 19 November 2026
+            Last Updated: 30 November 2026
           </p>
           <hr className="mt-10 border-border-default" />
         </header>
@@ -173,6 +173,68 @@ export const PrivacyPolicyPage: React.FC = () => {
               <li>KYC Documentation</li>
             </ul>
             <p>Payment card details are processed by authorized payment processors and are not stored directly by AntiRot.</p>
+
+            <h3 className="text-xl font-medium text-text-primary mt-8 mb-4">2.7 Advertising Technologies (Google AdMob)</h3>
+            <p>
+              AntiRot integrates Google AdMob through the Google Mobile Ads SDK. Rewarded advertisements may be
+              shown in Chat Buddy.
+            </p>
+            <p className="mt-4">
+              When the Google Mobile Ads SDK runs, Google documents that the SDK may automatically collect and
+              share certain information for advertising, analytics, and fraud prevention. Depending on the
+              device, SDK version, and session, this may include:
+            </p>
+            <ul className="list-disc pl-6 space-y-1 mt-2 mb-4">
+              <li>IP address, which may be used to estimate the general location of a device</li>
+              <li>
+                User product interactions and related information, including app launches, taps, and video
+                views
+              </li>
+              <li>
+                Diagnostic information related to the performance of the app and the ads SDK, including crash
+                logs and other performance signals
+              </li>
+              <li>
+                Device and account identifiers, including the Android Advertising ID and App Set ID where
+                applicable, and other identifiers related to signed-in accounts on the device where applicable
+              </li>
+            </ul>
+            <p className="mb-4">
+              Google processes this information as described in Google&apos;s policies. Google documents that
+              data collected by the Google Mobile Ads SDK is encrypted in transit using Transport Layer Security
+              (TLS). Android users may reset or delete their Advertising ID in Android settings; doing so does
+              not necessarily stop all advertising-related data processing by the SDK.
+            </p>
+            <p>
+              Further detail is available in{' '}
+              <a
+                href="https://policies.google.com/privacy"
+                className="text-primary-default hover:underline"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Google&apos;s Privacy Policy
+              </a>
+              ,{' '}
+              <a
+                href="https://policies.google.com/technologies/ads"
+                className="text-primary-default hover:underline"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Google&apos;s Advertising technologies
+              </a>
+              , and{' '}
+              <a
+                href="https://developers.google.com/admob/android/privacy/play-data-disclosure"
+                className="text-primary-default hover:underline"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Google&apos;s Play data disclosure for the Google Mobile Ads SDK
+              </a>
+              .
+            </p>
           </section>
 
           <section className="space-y-4">
@@ -202,6 +264,7 @@ export const PrivacyPolicyPage: React.FC = () => {
               <li>Enforce platform policies</li>
               <li>Provide customer support</li>
               <li>Conduct analytics</li>
+              <li>Deliver and measure in-app advertising (including through Google AdMob)</li>
               <li>Improve security</li>
               <li>Comply with legal obligations</li>
             </ul>
@@ -245,10 +308,16 @@ export const PrivacyPolicyPage: React.FC = () => {
                 <ul className="list-disc pl-6 space-y-1">
                   <li>Cloud Hosting</li>
                   <li>Analytics</li>
+                  <li>Advertising (Google AdMob / Google Mobile Ads)</li>
                   <li>Payment Processing</li>
                   <li>Customer Support</li>
                   <li>Security Services</li>
                 </ul>
+                <p className="mt-3">
+                  When Google AdMob is used, advertising-related information described in Section 2.7 may be
+                  shared with Google for advertising, analytics, and fraud prevention, as described in Google&apos;s
+                  documentation for the Google Mobile Ads SDK.
+                </p>
               </div>
 
               <div>
