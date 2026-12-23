@@ -1,0 +1,13 @@
+---
+description: No co-author or AI attribution trailers in commits
+alwaysApply: true
+---
+
+# No co-authors
+
+- Never add `Co-authored-by` (or any similar trailer, including Cursor attribution) to commits in this repo.
+- Do not pass `--trailer` for co-authors when committing.
+- If a commit message already contains `Co-authored-by`, rewrite it before push.
+- Use a single-line conventional message with a lowercase description: `feat|fix|perf|refactor|style|docs|test|chore|ci|build|revert(scope): summary`.
+- Never bypass the git hooks (`--no-verify`). `commit-msg` rejects trailers, `pre-push` rejects pushed commits that carry them, and both protected-branch checks block direct work on `develop`, `pre-release`, `release`, `main` and `master`.
+- Do not push unless the user asks.

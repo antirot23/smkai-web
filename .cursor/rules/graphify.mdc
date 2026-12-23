@@ -1,0 +1,11 @@
+---
+description: Use the local graphify knowledge graph for architecture work
+alwaysApply: true
+---
+
+# graphify
+
+- The knowledge graph lives in `graphify-out/` (gitignored). Read `graphify-out/GRAPH_REPORT.md` before an architecture question or a cross-module change, then confirm important edges in source.
+- graphify is installed as a uv tool (`uv tool install graphifyy`). Do not install it with pip and do not vendor it into the repo.
+- Build or rebuild code-only (local AST, no API calls): `graphify extract . --code-only` then `graphify cluster-only . --no-label`.
+- After a structural code change, refresh with `graphify update .`. Do not start a second watcher if one is running.

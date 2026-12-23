@@ -1,0 +1,5 @@
+#!/bin/sh
+# Block direct commits on protected branches, lint staged files only, scan staged changes for secrets.
+node scripts/check-protected-branch.mjs || exit 1
+node scripts/lint-staged.mjs || exit 1
+exec node scripts/run-gitleaks.mjs

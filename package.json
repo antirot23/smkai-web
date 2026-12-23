@@ -8,7 +8,11 @@
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "seo:check": "node scripts/seo-validate.mjs"
+    "seo:check": "node scripts/seo-validate.mjs",
+    "gitleaks": "node scripts/run-gitleaks.mjs",
+    "gitleaks:scan": "node scripts/run-gitleaks.mjs detect --source . --redact --no-git --config .gitleaks.toml",
+    "hooks:install": "node scripts/install-git-hooks.mjs",
+    "postinstall": "node scripts/install-git-hooks.mjs"
   },
   "dependencies": {
     "@emotion/is-prop-valid": "^1.4.0",
@@ -43,5 +47,6 @@
     "typescript": "~6.0.2",
     "typescript-eslint": "^8.59.2",
     "vite": "^8.0.12"
-  }
+  },
+  "packageManager": "yarn@4.9.1"
 }

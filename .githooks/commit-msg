@@ -1,0 +1,3 @@
+#!/bin/sh
+# Conventional commits; Co-authored-by / Cursor attribution trailers are rejected.
+exec node scripts/check-commit-msg.mjs "$1"
