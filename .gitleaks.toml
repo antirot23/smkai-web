@@ -1,0 +1,14 @@
+title = "SMKAI web gitleaks"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Local tooling paths and gitignored env files"
+paths = [
+  '''(?i)graphify-out''',
+  '''(?i)\.yarn''',
+  '''(?i)yarn\.lock''',
+  '''(?i)\.env$''',
+  '''(?i)\.env\.''',
+]

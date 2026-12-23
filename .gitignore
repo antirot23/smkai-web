@@ -31,3 +31,6 @@ dist-ssr
 !.yarn/sdks
 !.yarn/versions
 .yarn/install-state.gz
+
+# Graphify local artifacts
+graphify-out/
