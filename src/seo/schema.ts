@@ -45,6 +45,7 @@ export function softwareApplicationSchema() {
     alternateName: ['Anti Rot', 'Antirot'],
     applicationCategory: 'SocialNetworkingApplication',
     operatingSystem: 'Android',
+    softwareVersion: PRODUCT_TRUTH.platforms.android.currentVersion,
     url: SITE.productUrl,
     downloadUrl: SITE.playStoreUrl,
     description: PRODUCT_TRUTH.brand.positioning,
