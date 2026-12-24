@@ -11,7 +11,7 @@ export type ProductFeature = {
 };
 
 export const PRODUCT_TRUTH = {
-  version: '2026-11-19',
+  version: '2026-12-24',
   brand: {
     name: 'AntiRot',
     alternateNames: ['Anti Rot', 'Antirot'],
@@ -41,6 +41,7 @@ export const PRODUCT_TRUTH = {
       packageId: 'com.antirot',
       playStoreUrl: 'https://play.google.com/store/apps/details?id=com.antirot',
       label: 'Available on Google Play',
+      currentVersion: '1.4.0',
     },
     ios: {
       available: false,
@@ -54,7 +55,7 @@ export const PRODUCT_TRUTH = {
   releaseStatus: {
     label: 'Available on Android',
     summary:
-      'AntiRot is installable on Google Play. Some community modes and paid Pro checkout remain behind feature flags while we expand carefully.',
+      'AntiRot 1.4.0 is live on Google Play. Some community modes and paid Pro checkout remain behind feature flags while we expand carefully.',
     waitlistFormUrl:
       'https://docs.google.com/forms/d/e/1FAIpQLSd3NG6TAiwc6lQxkNLwVegiMS19ck20qpmhcORqQObo83xPww/viewform?usp=sharing&ouid=116044772597740770916',
   },
@@ -63,7 +64,7 @@ export const PRODUCT_TRUTH = {
       id: 'daily-friction',
       name: 'Daily Friction',
       shortDescription:
-        'Daily current-affairs questions on Home that spark thought and invite Sip responses - typically multiple prompts, not a single question.',
+        'Daily current-affairs questions on Home that spark thought - typically multiple prompts, not a single question. Each headline opens for thinking first, and Sip video responses unlock at its scheduled time.',
       status: 'available',
       category: 'core',
     },
@@ -87,7 +88,7 @@ export const PRODUCT_TRUTH = {
       id: 'chat-buddy',
       name: '1:1 Chat Buddy',
       shortDescription:
-        'Interest-based matching into timed one-to-one conversations (default session length: 10 minutes).',
+        'Interest-based matching into timed one-to-one conversations (default session length: 10 minutes). Extra new matches may be unlocked with an optional rewarded ad.',
       status: 'available',
       category: 'community',
     },

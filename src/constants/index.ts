@@ -43,7 +43,7 @@ export const PRODUCT_DATA = {
     {
       title: 'Daily Friction',
       description:
-        'The intellectual heartbeat of AntiRot. Each day, Home surfaces current-affairs questions that invite thought - and Sip responses.',
+        'The intellectual heartbeat of AntiRot. Each day, Home surfaces current-affairs questions that invite thought first - Sip responses unlock at each headline\'s scheduled time.',
       status: 'available' as const,
     },
     {
@@ -109,12 +109,15 @@ export const CURRENT_BUILDING = [
   { label: 'MVP Complete', status: 'done' as const },
   { label: 'Internal Testing', status: 'done' as const },
   { label: 'On Google Play (Android)', status: 'done' as const },
+  { label: 'Version 1.4.0 live on Google Play', status: 'done' as const },
   { label: 'Expanding community modes', status: 'active' as const },
 ];
 
 export const RECENT_PROGRESS = [
-  'AntiRot installable on Google Play for Android',
+  'AntiRot 1.4.0 live on Google Play for Android',
   'Daily Friction, Sips, Chai Tapri, Chat Buddy, and Pass the Cup available',
+  'Daily Friction headlines unlock Sip responses on a scheduled timeline',
+  'Smoother Chat Buddy sessions and Sip video playback',
   'Share links via joinantirot.com deep-link into the app',
   'Debate, Adda, and Pro checkout advancing carefully behind flags',
 ];
@@ -122,7 +125,7 @@ export const RECENT_PROGRESS = [
 export const ROADMAP_DATA = [
   {
     phase: 'Available now',
-    description: 'Android app on Google Play with core participation features.',
+    description: 'Android app (version 1.4.0) on Google Play with core participation features.',
   },
   {
     phase: 'In testing',
@@ -147,7 +150,7 @@ export const FAQ_DATA = [
   {
     question: 'What is available in AntiRot today?',
     answer:
-      'On Android you can use Daily Friction, Sips, Chai Tapri communities, 1:1 Chat Buddy, Pass the Cup storytelling, Direct Chat, Buzz, Aro, and built-in safety controls. Get the app on Google Play or visit joinantirot.com.',
+      'On Android (version 1.4.0) you can use Daily Friction, Sips, Chai Tapri communities, 1:1 Chat Buddy, Pass the Cup storytelling, Direct Chat, Buzz, Aro, and built-in safety controls. Get the app on Google Play or visit joinantirot.com.',
   },
   {
     question: 'What is still in testing?',
