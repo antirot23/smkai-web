@@ -56,7 +56,7 @@ export const FeaturedProductSection = () => {
                 <div className="flex items-center gap-3 mb-3 flex-wrap">
                   <RotlessText variant="title" className="text-white text-xl group-hover:text-primary-default transition-colors">{feature.title}</RotlessText>
                   <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-1 rounded-full bg-primary-default/20 text-primary-default border border-primary-default/30">
-                    Available now
+                    {feature.status === 'available' ? 'Available now' : 'In testing'}
                   </span>
                 </div>
                 <RotlessText variant="chat" className="text-text-tertiary leading-relaxed text-[15px]">

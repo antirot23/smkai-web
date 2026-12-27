@@ -14,7 +14,7 @@ export const HERO_DATA = {
   badge: PRODUCT_TRUTH.releaseStatus.label,
   headline: PRODUCT_TRUTH.brand.tagline,
   subheadline:
-    'AntiRot turns daily questions and ideas into short video perspectives, Tapri conversations, and collaborative storytelling. Built by SMKAI Ventures for the next generation of social media.',
+    'AntiRot turns daily questions and ideas into short video perspectives, Tapri conversations, collaborative storytelling, and Brew games. Built by SMKAI Ventures for the next generation of social media.',
 };
 
 export const MISSION_DATA = {
@@ -26,7 +26,7 @@ export const MISSION_DATA = {
     {
       title: 'Active Participation',
       description:
-        "You don't just consume content. Interactions begin with ideas - Daily Friction prompts, Sip responses, and community rooms that ask you to show up.",
+        "You don't just consume content. Interactions begin with ideas - Daily Friction prompts, Sip responses, community rooms, and Brew games that ask you to show up.",
     },
     {
       title: 'Reputation Driven',
@@ -58,6 +58,12 @@ export const PRODUCT_DATA = {
         'Your in-app AI companion for product guidance and conversation. Broader automated moderation tooling continues to evolve.',
       status: 'available' as const,
     },
+    {
+      title: 'Brew & Build',
+      description:
+        'From Chai Tapri, play the daily Chai Circuit puzzle or Pech: Unbroken, a single-player kite duel added in 1.4.1.',
+      status: 'available' as const,
+    },
   ],
 };
 
@@ -77,6 +83,12 @@ export const CHAI_TAPRI_FEATURES = [
     title: 'Your Chai Tapri',
     description:
       'Create or join text-based Tapri spaces with invites, join requests, and host moderation tools.',
+    status: 'available' as const,
+  },
+  {
+    title: 'Brew & Build',
+    description:
+      'Daily Chai Circuit puzzles and the Pech kite duel from the Brew stall. A fuller creator studio is still ahead.',
     status: 'available' as const,
   },
   {
@@ -109,23 +121,24 @@ export const CURRENT_BUILDING = [
   { label: 'MVP Complete', status: 'done' as const },
   { label: 'Internal Testing', status: 'done' as const },
   { label: 'On Google Play (Android)', status: 'done' as const },
-  { label: 'Version 1.4.0 live on Google Play', status: 'done' as const },
+  { label: 'Version 1.4.1 live on Google Play', status: 'done' as const },
   { label: 'Expanding community modes', status: 'active' as const },
 ];
 
 export const RECENT_PROGRESS = [
-  'AntiRot 1.4.0 live on Google Play for Android',
-  'Daily Friction, Sips, Chai Tapri, Chat Buddy, and Pass the Cup available',
-  'Daily Friction headlines unlock Sip responses on a scheduled timeline',
-  'Smoother Chat Buddy sessions and Sip video playback',
-  'Share links via joinantirot.com deep-link into the app',
+  'AntiRot 1.4.1 live on Google Play for Android',
+  'Pech: Unbroken kite duel added to Brew & Build',
+  'Daily Friction Phase 2 follows each headline scheduled Sip unlock',
+  'Sip question picker keeps Phase 1 headlines locked until responses open',
+  'Notification delivery republishes the device token on process start',
   'Debate, Adda, and Pro checkout advancing carefully behind flags',
 ];
 
 export const ROADMAP_DATA = [
   {
     phase: 'Available now',
-    description: 'Android app (version 1.4.0) on Google Play with core participation features.',
+    description:
+      'Android app (version 1.4.1) on Google Play with Daily Friction, Sips, Tapri, Chat Buddy, Pass the Cup, Brew games, and My AntiRot.',
   },
   {
     phase: 'In testing',
@@ -133,7 +146,7 @@ export const ROADMAP_DATA = [
   },
   {
     phase: 'Next',
-    description: 'Broader rollout of flagged modes and polished onboarding.',
+    description: 'Broader rollout of flagged modes, a fuller Brew creator studio, and polished onboarding.',
   },
   {
     phase: 'Later',
@@ -150,17 +163,17 @@ export const FAQ_DATA = [
   {
     question: 'What is available in AntiRot today?',
     answer:
-      'On Android (version 1.4.0) you can use Daily Friction, Sips, Chai Tapri communities, 1:1 Chat Buddy, Pass the Cup storytelling, Direct Chat, Buzz, Aro, and built-in safety controls. Get the app on Google Play or visit joinantirot.com.',
+      'On Android (version 1.4.1) you can use Daily Friction, Sips, Chai Tapri communities, 1:1 Chat Buddy, Pass the Cup storytelling, Brew games (Chai Circuit and Pech), Direct Chat, Buzz, Aro, My AntiRot analytics, and built-in safety controls. Get the app on Google Play or visit joinantirot.com.',
   },
   {
     question: 'What is still in testing?',
     answer:
-      'Current Affairs Adda, Anonymous Debate, AntiRot+ checkout, and parts of Brew & Build / Chai Circuit are built but gated. We do not advertise them as generally available until they ship openly.',
+      'Current Affairs Adda, Anonymous Debate, and AntiRot+ checkout are built but gated. We do not advertise them as generally available until they ship openly.',
   },
   {
     question: 'What is Chai Tapri?',
     answer:
-      'Chai Tapri is our community-first discussion ecosystem inspired by Indian chai-stall culture. Available stalls and rooms include Chat Buddy, Pass the Cup, and member Tapris. Adda and Debate remain in testing.',
+      'Chai Tapri is our community-first discussion ecosystem inspired by Indian chai-stall culture. Available stalls and rooms include Chat Buddy, Pass the Cup, Brew games, and member Tapris. Adda and Debate remain in testing.',
   },
   {
     question: 'How do you plan to monetize?',
