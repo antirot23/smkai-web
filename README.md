@@ -5,7 +5,7 @@ The official landing page and web presence for SMKAI Ventures and AntiRot.
 ## About
 AntiRot is not your ordinary social media or education app. We're replacing endless scrolling with meaningful thinking. 
 
-This repository contains the marketing site built to introduce users to the AntiRot mobile app, showcasing features like Chai Tapri and 1v1 Debates. It also serves as the corporate landing page for SMKAI Ventures Private Limited.
+This repository contains the marketing site built to introduce users to the AntiRot mobile app, showcasing shipped features such as Daily Friction, Chai Tapri, and Brew games. Debate stays labeled as in testing until it launches. The site also serves as the corporate landing page for SMKAI Ventures Private Limited.
 
 ## Tech Stack
 - **Framework:** React 19 + Vite

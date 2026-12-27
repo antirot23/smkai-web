@@ -54,7 +54,7 @@ export function softwareApplicationSchema() {
       price: '0',
       priceCurrency: 'INR',
       availability: 'https://schema.org/InStock',
-      description: 'Free to install on Google Play. Optional AntiRot+ checkout is currently gated.',
+      description: 'Free to install on Google Play. Optional AntiRot+ checkout is not generally available yet.',
     },
     featureList: available.join(', '),
     publisher: {

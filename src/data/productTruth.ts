@@ -11,15 +11,15 @@ export type ProductFeature = {
 };
 
 export const PRODUCT_TRUTH = {
-  version: '2026-12-24',
+  version: '2026-12-27',
   brand: {
     name: 'AntiRot',
     alternateNames: ['Anti Rot', 'Antirot'],
     tagline: 'THE NEXT GENERATION Social media',
     positioning:
-      'A social app that rewards participation over passive scrolling - daily questions, short video perspectives, and community conversation spaces.',
+      'A social app that rewards participation over passive scrolling - daily questions, short video perspectives, community conversation spaces, and Brew games.',
     philosophy:
-      'Humanity did not evolve through scrolling. It evolved through questions. AntiRot is built for active participation: respond, discuss, match, and create - not endless consumption.',
+      'Humanity did not evolve through scrolling. It evolved through questions. AntiRot is built for active participation: respond, discuss, match, play, and create - not endless consumption.',
   },
   company: {
     name: 'SMKAI Ventures',
@@ -41,7 +41,7 @@ export const PRODUCT_TRUTH = {
       packageId: 'com.antirot',
       playStoreUrl: 'https://play.google.com/store/apps/details?id=com.antirot',
       label: 'Available on Google Play',
-      currentVersion: '1.4.0',
+      currentVersion: '1.4.1',
     },
     ios: {
       available: false,
@@ -55,10 +55,16 @@ export const PRODUCT_TRUTH = {
   releaseStatus: {
     label: 'Available on Android',
     summary:
-      'AntiRot 1.4.0 is live on Google Play. Some community modes and paid Pro checkout remain behind feature flags while we expand carefully.',
+      'AntiRot 1.4.1 is live on Google Play. This release tightens Daily Friction phase timing, locks Sip uploads until a question opens, improves notification delivery, and adds the Pech kite-duel to Brew. Adda rooms, Debate, and paid Pro checkout remain behind feature flags.',
     waitlistFormUrl:
       'https://docs.google.com/forms/d/e/1FAIpQLSd3NG6TAiwc6lQxkNLwVegiMS19ck20qpmhcORqQObo83xPww/viewform?usp=sharing&ouid=116044772597740770916',
   },
+  releaseNotes: [
+    'Daily Friction Phase 2 unlocks from each headline scheduled Sip time, not a fixed 24-hour delay.',
+    'The Sip question picker keeps Phase 1 questions locked until video responses open.',
+    'Brew & Build now includes Pech: Unbroken, a single-player kite duel, alongside the daily Chai Circuit puzzle.',
+    'Notification delivery republishes the device token when the app process starts.',
+  ],
   features: [
     {
       id: 'daily-friction',
@@ -72,7 +78,7 @@ export const PRODUCT_TRUTH = {
       id: 'sips',
       name: 'Sips',
       shortDescription:
-        'Short video perspectives tied to questions and headlines. Watch, respond, comment, and follow creators.',
+        'Short video perspectives tied to questions and headlines. Watch, respond, comment, and follow creators. The question picker keeps a headline locked until its Sip window opens.',
       status: 'available',
       category: 'core',
     },
@@ -101,6 +107,14 @@ export const PRODUCT_TRUTH = {
       category: 'community',
     },
     {
+      id: 'brew-and-build',
+      name: 'Brew & Build',
+      shortDescription:
+        'Playable games from the Chai Tapri Brew stall: the daily Chai Circuit puzzle and Pech: Unbroken, a single-player kite duel. A fuller collaborative creator studio is not the live loop yet.',
+      status: 'available',
+      category: 'community',
+    },
+    {
       id: 'direct-chat',
       name: 'Direct Chat & Buzz',
       shortDescription:
@@ -115,6 +129,14 @@ export const PRODUCT_TRUTH = {
         'In-app AI companion for product guidance and conversation. Broader automated moderation tooling is still evolving.',
       status: 'available',
       category: 'companion',
+    },
+    {
+      id: 'my-antirot',
+      name: 'My AntiRot',
+      shortDescription:
+        'Personal analytics in Profile: participation overviews, spaces, and history so you can see how you actually use the app.',
+      status: 'available',
+      category: 'platform',
     },
     {
       id: 'safety',
@@ -148,14 +170,6 @@ export const PRODUCT_TRUTH = {
       status: 'testing',
       category: 'platform',
     },
-    {
-      id: 'brew-and-build',
-      name: 'Brew & Build / Chai Circuit',
-      shortDescription:
-        'Creator and puzzle/circuit surfaces exist partially; the Chai Tapri Brew stall still routes through a work-in-progress experience.',
-      status: 'testing',
-      category: 'community',
-    },
   ] as ProductFeature[],
   pricing: {
     free: {
@@ -165,6 +179,7 @@ export const PRODUCT_TRUTH = {
     pro: {
       label: 'AntiRot+',
       publicPriceClaim: null as string | null,
+      publicNote: 'Optional AntiRot+ checkout is not generally available yet. AntiRot is free to install.',
       note:
         'Pro checkout is feature-flagged. Do not publish a live price on marketing pages until payments are confirmed live. Internal targets have used ₹399/month (live plan) and ₹499 (UAT).',
       benefitsWhenEnabled: [
@@ -179,6 +194,7 @@ export const PRODUCT_TRUTH = {
     'Idea-first loop: questions and headlines invite responses instead of pure influencer feeds.',
     'Indianised community framing through Chai Tapri stalls and Tapri rooms.',
     'Structured social modes: timed Chat Buddy, collaborative Pass the Cup writing, short video Sips.',
+    'Brew games for a finite challenge: daily Chai Circuit and the Pech kite duel.',
     'Participation over passive scrolling as the product philosophy.',
   ],
   safetyNotes: [
